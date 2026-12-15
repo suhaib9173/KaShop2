@@ -22,9 +22,10 @@ import { getTheme } from './theme';
  const queryClient = new QueryClient();
 export default function App() {
  const mode=useThemeStore((state)=>state.mode);
+ const theme=getTheme(mode);
   return (
     <>
- <ThemeProvider theme={getTheme(mode)}>
+ <ThemeProvider theme={theme}>
 
         <QueryClientProvider client={queryClient}>
 

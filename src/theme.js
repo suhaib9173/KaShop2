@@ -33,20 +33,15 @@ export const getTheme=(mode)=>{
 return createTheme({
     palette:mode==='light'?lightPalette:darkPalette,
     shape:{borderRadius:8},
-    typography:{h1:{fontWeight:700},h2:{fontWeight:700},h3:{fontWeight:700},h4:{fontWeight:700,fontSize:'1.75rem'},h5:{fontWeight:600},h6:{fontWeight:600},button:{textTransform:'none',fontWeight:600}}
+    typography:
+    {
+        button:{
+textTransform:'capitalize'
+        },
+        h1:{fontWeight:700},h2:{fontWeight:700},h3:{fontWeight:700},h4:{fontWeight:700,fontSize:'1.75rem'},h5:{fontWeight:600},h6:{fontWeight:600},button:{textTransform:'none',fontWeight:600}}
 })
 }
-const theme=createTheme({
-   
-    palette:{
-        mode:'dark',
-        primary:{
-            main:'#ef0505',
-            contrastText:'#fff',
-         
-        },
-      
-    },
+
    
        
-});
+

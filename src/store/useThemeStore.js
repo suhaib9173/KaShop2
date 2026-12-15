@@ -1,10 +1,13 @@
 import { create } from "zustand";
 
-const useThemeStore=create((set)=>({
-    mode:'light',
-    toggleMode:()=>set((state)=>({
-        mode:state.mode==='light'? 'dark' :'light'
-    }))
+const useThemeStore=create((set,get)=>({
+    mode:localStorage.getItem('mode')||'light',
+    toggleMode:()=>{
+        const currentMode=get().mode;
+        const newMode=currentMode=='light'?'dark':'light';
+        set({mode:newMode});
+        localStorage.setItem('mode',newMode);
+    }
 }));
 
 
