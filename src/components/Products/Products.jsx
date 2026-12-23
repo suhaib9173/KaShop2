@@ -4,8 +4,10 @@ import ProductCard from "./ProductsCard";
 import { Link as MuiLink } from '@mui/material'
 import { Link, Link as RouterLink } from 'react-router'
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
+import { useTranslation } from "react-i18next";
 
 export default function Products() {
+  const {t}=useTranslation();
     const{data,isPending,isError}=UseProducts();
     if(isPending){
         return<CircularProgress/>
@@ -16,8 +18,8 @@ export default function Products() {
   return (
   <>
   <Box sx={{display:'flex',justifyContent:'space-between',mb:3}}>
-  <Typography variant="h5">Featured Products</Typography>
-  <MuiLink sx={{display:'flex',alignItems:'center',gap:0.5,fontWeight:600}} underline="hover" component={Link} to={'/'}>Explore all products
+  <Typography variant="h5">{t("home.featured products")}</Typography>
+  <MuiLink sx={{display:'flex',alignItems:'center',gap:0.5,fontWeight:600}} underline="hover" component={Link} to={'/'}>{t("home.explore all products")}
    <ArrowForwardIcon sx={{fontSize:14}}/></MuiLink>
 
   </Box>

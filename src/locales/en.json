@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "home": "Home",
+    "login": "Login",
+    "logout": "Logout",
+    "cart": "Cart",
+    "switchLanguage": "العربية",
+    "register": "Register"
+  },
+  "home": {
+    "shop by category": "Shop By Category",
+    "featured products": "Featured Products",
+    "error load categories": "Failed To Load Categories",
+    "error load products": "Failed To Load Products",
+    "view all": "View All",
+    "explore all products": "Explore all products",
+    "add to cart": "Add To Cart"
+  },
+  "categories": {
+    "mobiles": "Mobiles",
+    "clothes": "Clothes",
+    "electronics": "Electronics",
+    "shoes": "Shoes"
+  },
+  "products": {
+  "reviews": "Reviews",
+  "noreviews": "No Reviews Yet.",
+  "in stock": "In Stock",
+  "out of stock": "Out Of Stock",
+  "add to cart": "Add To Cart",
+  "error load product": "Failed To Load Product",
+  "product not found": "Product Not Found"
+}
+}

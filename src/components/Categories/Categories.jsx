@@ -4,7 +4,9 @@ import CategoryItem from "./Categoriesitem";
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import { Link as MuiLink } from '@mui/material'
 import { Link as RouterLink } from 'react-router'
+import { useTranslation } from "react-i18next";
 export default function Categories() {
+    const{t}=useTranslation();
     const{data:categories,isPending,isError}=UseCategories();
     if(isPending){
         return<CircularProgress/>
@@ -20,8 +22,8 @@ export default function Categories() {
 <Box sx={{display:'flex',justifyContent:'space-between',alignItems:'center',mb:3}}>
 
     
-            <Typography variant="h5" >Shop By Category</Typography>
-            <MuiLink underline="hover" component={RouterLink} to={'/'} sx={{fontSize:14,display:'flex',alignItems:'center',gap:0.5,fontWeight:600}}>View All
+            <Typography variant="h5" >{t("home.shop by category")}</Typography>
+            <MuiLink underline="hover" component={RouterLink} to={'/'} sx={{fontSize:14,display:'flex',alignItems:'center',gap:0.5,fontWeight:600}}>{t("home.view all")}
                 <ArrowForwardIcon sx={{fontSize:14}}/>
             </MuiLink>
     

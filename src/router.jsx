@@ -10,6 +10,7 @@ import SendCode from "./pages/SendCode/SendCode.jsx";
 import ResetPassword from "./pages/ResetPassword/ResetPassword.jsx";
 import ProductDetails from "./pages/ProductDetails.jsx";
 import CartItems from "./pages/Cart/CartItems.jsx";
+import ProtectedRouter from "./components/ProtectedRouter/ProtectedRouter.jsx";
 
 
 
@@ -29,8 +30,16 @@ children:[
       
     }
    ,{
-path:'/cart',
-element:<CartItems/>
+element:<ProtectedRouter/>,
+children:[
+    {
+        path:'/cart',
+element:
+
+<CartItems/>
+
+    }
+]
    },
      {
         path:'products/:id',

@@ -1,0 +1,33 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "cart": "سلة التسوق",
+    "switchLanguage": "English",
+    "register": "إنشاء حساب"
+  },
+  "home": {
+    "shop by category": "تسوق حسب الفئة",
+    "featured products": "المنتجات المميزة",
+    "error load categories": "فشل تحميل الفئات",
+    "error load products": "فشل تحميل المنتجات",
+    "view all": "عرض الكل",
+    "explore all products": "استكشف جميع المنتجات",
+    "add to cart": "أضف إلى السلة"
+  },
+  "categories": {
+    "mobiles": "الهواتف المحمولة",
+    "clothes": "الملابس",
+    "electronics": "الإلكترونيات",
+    "shoes": "الأحذية"
+  },
+  "products": {
+    "reviews": "التقييمات",
+    "in stock": "متوفر",
+    "out of stock": "غير متوفر",
+    "add to cart": "أضف إلى السلة",
+    "error load product": "فشل تحميل المنتج",
+    "product not found": "المنتج غير موجود"
+  }
+}
