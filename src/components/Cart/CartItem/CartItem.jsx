@@ -1,7 +1,7 @@
 import { Box, IconButton, Paper, Typography } from "@mui/material";
 
-import useUpdateCartItem from "../../../hooks/useUpdateCartItem";
-import useRemoveItemCart from "../../../hooks/useRemoveItemCart";
+import useUpdateCartItem from "../../../hooks/UseUpdateCartItem";
+import useRemoveItemCart from "../../../hooks/UseRemoveItemCart";
 import AddIcon from "@mui/icons-material/Add";
 import RemoveIcon from "@mui/icons-material/Remove";
 

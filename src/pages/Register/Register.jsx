@@ -1,5 +1,5 @@
 import { yupResolver } from "@hookform/resolvers/yup";
-import { Alert, Box, Button, Container, Divider, TextField, Typography } from "@mui/material";
+import { Alert, Box, Button, Divider, TextField, Typography } from "@mui/material";
 import { useForm } from "react-hook-form";
 import { registerSchema } from "../../validations/authSchema";
 import axios from "axios";

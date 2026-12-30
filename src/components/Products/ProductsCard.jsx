@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router';
 import AddShoppingCartOutlinedIcon from '@mui/icons-material/AddShoppingCartOutlined';
 import { toast } from 'react-toastify';
 import { useAuthStore } from '../../store/useAuthSotre';
-import useAddToCart from '../../hooks/useAddToCart';
+import useAddToCart from '../../hooks/UseAddToCart';
 import { useTranslation } from 'react-i18next';
 
 export default function ProductsCard({products}) {

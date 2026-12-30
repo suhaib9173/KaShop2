@@ -1,13 +1,13 @@
 
-import UseProduct from '../hooks/useProduct'
+import useProduct from '../hooks/UseProduct'
 import { useNavigate, useParams } from 'react-router';
-import { Alert, Box, Button, Card, CardMedia, Chip, CircularProgress, Container, Divider, Paper, Rating, TextareaAutosize, Typography } from '@mui/material';
+import { Alert, Box, Button, Card, CardMedia, Chip, CircularProgress, Container, Divider, Rating, Typography } from '@mui/material';
 import ReviewItem from '../components/ReviewItem/ReviewItem';
 
 
 import { useAuthStore } from '../store/useAuthSotre';
 import { Slide, toast } from 'react-toastify';
-import useAddToCart from "../hooks/useAddToCart";
+import useAddToCart from "../hooks/UseAddToCart";
 import AddReview from '../components/AddReview/AddReview';
 
 
@@ -16,7 +16,7 @@ export default function ProductDetails() {
  const token=useAuthStore((state)=>state.token);
 const navigate=useNavigate();
     const{id}=useParams();
-    const{data,isPending,isError}=UseProduct(id);
+    const{data,isPending,isError}=useProduct(id);
 const{mutate:addToCart,isPending:addToCartPending}=useAddToCart();
       if(isPending) return<CircularProgress/>
         if(isError) return<Alert severity='error'>Failed To Load Product Details.</Alert>

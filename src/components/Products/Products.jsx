@@ -1,5 +1,5 @@
 import { Alert, Box, CircularProgress, Typography } from "@mui/material";
-import UseProducts from "../../hooks/useProducts"
+import UseProducts from "../../hooks/UseProducts"
 import ProductCard from "./ProductsCard";
 import { Link as MuiLink } from '@mui/material'
 import { Link } from 'react-router'

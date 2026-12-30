@@ -1,5 +1,5 @@
 import { Alert, Box, CircularProgress, Typography } from "@mui/material";
-import { UseCategories } from "../../hooks/useCategories"
+import { UseCategories } from "../../hooks/UseCategories"
 import CategoryItem from "./Categoriesitem";
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import { Link as MuiLink } from '@mui/material'

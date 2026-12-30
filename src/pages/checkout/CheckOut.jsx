@@ -1,5 +1,5 @@
 import { Alert, Box, Button, CircularProgress, Divider, FormControl, FormControlLabel, FormLabel, Paper, Radio, RadioGroup, Typography } from "@mui/material";
-import useCart from "../../hooks/useCart";
+import useCart from "../../hooks/UseCart";
 import { useState } from "react";
 import useCheckOut from "../../hooks/useCheckOut";
 import { toast } from "react-toastify";

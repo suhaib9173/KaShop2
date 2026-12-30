@@ -8,7 +8,7 @@ import { useAuthStore } from "../../store/useAuthSotre";
 import { useLanguageStore } from "../../store/useLanguageStore";
 import { useTranslation } from "react-i18next";
 import ShoppingCartOutlinedIcon from '@mui/icons-material/ShoppingCartOutlined';
-import useCart from "../../hooks/useCart";
+import useCart from "../../hooks/UseCart";
 
 export default function Navbar() {
   const navigate=useNavigate();

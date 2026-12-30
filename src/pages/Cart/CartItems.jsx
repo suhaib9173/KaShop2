@@ -5,7 +5,7 @@ import { useAuthStore } from '../../store/useAuthSotre';
 import { Link } from 'react-router';
 import CartSummary from '../../components/Cart/CartSummary/CartSummary';
 import CartItem from '../../components/Cart/CartItem/CartItem';
-import useCart from "../../hooks/useCart";
+import useCart from "../../hooks/UseCart";
 import DeleteForeverIcon from '@mui/icons-material/DeleteForever';
 import UseClearCart from '../../hooks/useClearCart';
 import Swal from 'sweetalert2';
