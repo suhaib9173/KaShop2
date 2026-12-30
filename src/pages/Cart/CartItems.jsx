@@ -7,7 +7,7 @@ import CartSummary from '../../components/Cart/CartSummary/CartSummary';
 import CartItem from '../../components/Cart/CartItem/CartItem';
 import useCart from "../../hooks/UseCart";
 import DeleteForeverIcon from '@mui/icons-material/DeleteForever';
-import UseClearCart from '../../hooks/useClearCart';
+import UseClearCart from '../../hooks/UseClearCart';
 import Swal from 'sweetalert2';
 
 export default function CartItems() {
