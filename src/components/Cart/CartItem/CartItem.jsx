@@ -7,7 +7,9 @@ import RemoveIcon from "@mui/icons-material/Remove";
 
 import DeleteIcon from "@mui/icons-material/Delete";
 import { toast } from "react-toastify";
+import { useTranslation } from "react-i18next";
 export default function CartItem({ item }) {
+  const{t}=useTranslation();
   const { mutate: updateCartItem, isPending } = useUpdateCartItem();
   const { mutate: removeCartItem, isPending: removePending } =
     useRemoveItemCart();
@@ -73,7 +75,7 @@ export default function CartItem({ item }) {
     </IconButton>
   </Box>
 
-  <Typography>Total: ${item.totalPrice}</Typography>
+  <Typography>{t('cart.total')} : ${item.totalPrice}</Typography>
 
   <IconButton disabled={removePending} sx={{ justifySelf: "center" }}>
     <DeleteIcon onClick={handleRemoveItemCart} />

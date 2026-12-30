@@ -29,5 +29,41 @@
     "add to cart": "أضف إلى السلة",
     "error load product": "فشل تحميل المنتج",
     "product not found": "المنتج غير موجود"
-  }
+  },
+  "footer": {
+  "description": "كل ما تحتاجه في مكان واحد.",
+  "quick links": "روابط سريعة",
+  "home": "الرئيسية",
+  "products": "المنتجات",
+  "cart": "السلة",
+  "profile": "الملف الشخصي",
+  "categories": "الأقسام",
+  "mobiles": "الهواتف",
+  "clothes": "الملابس",
+  "electronics": "الإلكترونيات",
+  "shoes": "الأحذية",
+  "rights": "جميع الحقوق محفوظة."
+},
+"cart": {
+  "shopping cart": "سلة التسوق",
+  "items": "المنتجات",
+  "clear cart": "إفراغ السلة",
+  "order summary": "ملخص الطلب",
+  "total": "المجموع",
+  "each": "للقطعة",
+  "checkout": "إتمام الطلب",
+  "proceed to checkout": "متابعة إتمام الطلب",
+  "empty cart": "سلة التسوق فارغة",
+  "are you sure": "هل أنت متأكد؟",
+  "clear message": "سيتم حذف جميع المنتجات من سلة التسوق.",
+  "confirm clear": "نعم، أفرغ السلة!",
+  "cancel": "إلغاء"
+},
+"profile": {
+  "info": "المعلومات الشخصية",
+  "orders": "الطلبات",
+  "full name": "الاسم الكامل",
+  "email": "البريد الإلكتروني",
+  "phone number": "رقم الهاتف"
+}
 }

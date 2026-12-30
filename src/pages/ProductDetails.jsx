@@ -9,10 +9,12 @@ import { useAuthStore } from '../store/useAuthSotre';
 import { Slide, toast } from 'react-toastify';
 import useAddToCart from "../hooks/UseAddToCart";
 import AddReview from '../components/AddReview/AddReview';
+import { useTranslation } from 'react-i18next';
 
 
 
 export default function ProductDetails() {
+  const{t}=useTranslation();
  const token=useAuthStore((state)=>state.token);
 const navigate=useNavigate();
     const{id}=useParams();
@@ -56,12 +58,12 @@ toast.error("Failed to add product to cart");
           <Box sx={{display:'flex',gap:1,alignItems:'center',flexWrap:'wrap'}}>
             <Rating value={Number(data.rate ?? data.rating ?? 0)} readOnly />
             <Typography>{data.rate ?? data.rating ?? 0}</Typography>
-            <Typography variant="caption" color="text.secondary">({(data.reviews ?? []).length} reviews)</Typography>
+            <Typography variant="caption" color="text.secondary">({(data.reviews ?? []).length} {t("products.reviews")})</Typography>
           </Box>
           <Typography variant="h5" sx={{fontSize:28,fontWeight:700,my:3}}>${Number(data.price).toFixed(2)}</Typography>
           <Chip size="small" sx={{mb:1}} color={inStock?'success':'error'} label={inStock?'In Stock':'Out of Stock'} />
           <Typography variant="body2" sx={{color:'text.secondary',lineHeight:1.6,mb:2}}>{data.description}</Typography>
-          <Button variant="contained" disabled={!inStock || addToCartPending} onClick={handleAddToCart} fullWidth>Add To Cart</Button>
+          <Button variant="contained" disabled={!inStock || addToCartPending} onClick={handleAddToCart} fullWidth>{t("products.add to cart")}</Button>
         </Card>
       </Box>
       <Divider sx={{my:3,borderBottomWidth:3}} />

@@ -30,5 +30,41 @@
   "add to cart": "Add To Cart",
   "error load product": "Failed To Load Product",
   "product not found": "Product Not Found"
+},
+"footer": {
+  "description": "Everything you need in one place.",
+  "quick links": "Quick Links",
+  "home": "Home",
+  "products": "Products",
+  "cart": "Cart",
+  "profile": "Profile",
+  "categories": "Categories",
+  "mobiles": "Mobiles",
+  "clothes": "Clothes",
+  "electronics": "Electronics",
+  "shoes": "Shoes",
+  "rights": "All rights reserved."
+},
+"cart": {
+  "shopping cart": "Shopping Cart",
+  "items": "Items",
+  "clear cart": "Clear Cart",
+  "order summary": "Order Summary",
+  "total": "Total",
+  "each": "each",
+  "checkout": "Checkout",
+  "proceed to checkout": "Proceed To Checkout",
+  "empty cart": "Your cart is empty",
+  "are you sure": "Are you sure?",
+  "clear message": "This will remove all items from your cart.",
+  "confirm clear": "Yes, clear cart!",
+  "cancel": "Cancel"
+},
+"profile": {
+  "info": "Personal Information",
+  "orders": "Orders",
+  "full name": "Full Name",
+  "email": "Email",
+  "phone number": "Phone Number"
 }
 }

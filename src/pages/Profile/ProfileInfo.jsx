@@ -1,7 +1,9 @@
 import { Alert, CircularProgress, Typography } from "@mui/material";
 import UseProfile from "../../hooks/useProfile"
+import { useTranslation } from "react-i18next";
 
 export default function ProfileInfo() {
+    const { t } = useTranslation();
    const{data,isPending,isError}= UseProfile();
    if(isPending){
     return<CircularProgress/>
@@ -12,9 +14,9 @@ export default function ProfileInfo() {
    console.log(data);
   return (
     <>
-    <Typography variant="h6" sx={{fontWeight:600}}>fullName: {data.fullName}</Typography>
-    <Typography variant="h6" sx={{fontWeight:600}}>Email: {data.email}</Typography>
-    <Typography variant="h6" sx={{fontWeight:600}}>phoneNumber: {data.phoneNumber}</Typography>
+    <Typography variant="h6" sx={{fontWeight:600}}>  {t('profile.full name')} : {data.fullName}</Typography>
+    <Typography variant="h6" sx={{fontWeight:600}}>{t('profile.email')} : {data.email}</Typography>
+    <Typography variant="h6" sx={{fontWeight:600}}>{t('profile.phone number')} : {data.phoneNumber}</Typography>
     
     
     </>

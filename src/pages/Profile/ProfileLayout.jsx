@@ -1,7 +1,9 @@
 import { Box, List, ListItemButton, ListItemText, Paper } from "@mui/material";
+import { useTranslation } from "react-i18next";
 import { Link, Outlet } from "react-router";
 
 export default function ProfileLayout() {
+    const{t}=useTranslation();
   return (
     <>
     
@@ -12,10 +14,10 @@ export default function ProfileLayout() {
 <Paper>
     <List>
         <ListItemButton component={Link} to={`/profile`}>
-            <ListItemText primary="Info"/>
+            <ListItemText primary={t('profile.info')}/>
         </ListItemButton>
         <ListItemButton component={Link} to={`/profile/orders`}>
-            <ListItemText primary="Orders"/>
+            <ListItemText primary={t('profile.orders')}/>
         </ListItemButton>
     </List>
 </Paper>

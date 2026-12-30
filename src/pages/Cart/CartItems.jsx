@@ -9,21 +9,24 @@ import useCart from "../../hooks/UseCart";
 import DeleteForeverIcon from '@mui/icons-material/DeleteForever';
 import UseClearCart from '../../hooks/UseClearCart';
 import Swal from 'sweetalert2';
+import { useTranslation } from 'react-i18next';
 
 export default function CartItems() {
+  const { t } = useTranslation();
  const token=useAuthStore((state)=>state.token);
     const{data,isPending,isError}=useCart();
     const{mutate:clearCart,isPending:clearCartPending}=UseClearCart();
-    console.log(data);
+  
 const handleClearCart = async () => {
   const result = await Swal.fire({
-    title: 'Are you sure?',
-    text: "This will remove all items from your cart. You won't be able to undo this.",
+    title: t('cart.are you sure'),
+    text: t('cart.clear message'),
     icon: 'warning',
     showCancelButton: true,
     confirmButtonColor: '#d32f2f',
     cancelButtonColor: '#6e7881',
-    confirmButtonText: 'Yes, clear cart',
+    confirmButtonText: t('cart.confirm clear'),
+    cancelButtonText: t('cart.cancel'),
   })
 
   if (result.isConfirmed) {
@@ -82,7 +85,7 @@ if(!token){
 },mt:3}}>
     <Box>
         <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', mb: 2 }}>
-    <Typography variant='h4'> Shopping Cart ({data.items.length} {data.items.length === 1 ? 'item' : 'items'})</Typography>
+    <Typography variant='h4'> {t('cart.shopping cart')} ({data.items.length} {data.items.length === 1 ? 'item' : 'items'})</Typography>
 
     
   <Button
@@ -91,7 +94,7 @@ if(!token){
     onClick={handleClearCart}
     disabled={clearCartPending}
   >
-    Clear Cart
+  {t('cart.clear cart')}
   </Button>
           
 </Box>
@@ -107,7 +110,7 @@ if(!token){
 <CartSummary total={data.cartTotal}/>
 
 </Box>
-<Button variant='contained' fullWidth component={Link} to={`/checkout`}>Proceed to CheckOut.</Button>
+<Button variant='contained' fullWidth component={Link} to={`/checkout`}>{t('cart.proceed to checkout')}</Button>
 </Box>
   
   </>
