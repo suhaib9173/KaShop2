@@ -1,5 +1,5 @@
 import { Alert, Box, CircularProgress, Typography } from "@mui/material";
-import { UseCategories } from "../../hooks/UseCategories"
+import { UseCategories } from "../../hooks/useCategories"
 import CategoryItem from "./Categoriesitem";
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import { Link as MuiLink } from '@mui/material'
@@ -8,6 +8,8 @@ import { useTranslation } from "react-i18next";
 export default function Categories() {
     const{t}=useTranslation();
     const{data:categories,isPending,isError}=UseCategories();
+    
+    
     if(isPending){
         return<CircularProgress/>
     }
@@ -38,7 +40,7 @@ export default function Categories() {
 {
 categories.map(category=>
     
-<CategoryItem category={category}  key={category.id}/>
+<CategoryItem category={category}  key={category.id} />
         
    
 )

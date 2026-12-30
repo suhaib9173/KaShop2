@@ -1,13 +1,14 @@
 
-import UseProduct from '../hooks/UseProduct'
+import UseProduct from '../hooks/useProduct'
 import { useNavigate, useParams } from 'react-router';
-import { Alert, Box, Button, Card, CardMedia, Chip, CircularProgress, Container, Divider, Rating, Typography } from '@mui/material';
+import { Alert, Box, Button, Card, CardMedia, Chip, CircularProgress, Container, Divider, Paper, Rating, TextareaAutosize, Typography } from '@mui/material';
 import ReviewItem from '../components/ReviewItem/ReviewItem';
 
 
 import { useAuthStore } from '../store/useAuthSotre';
 import { Slide, toast } from 'react-toastify';
-import useAddToCart from "../hooks/UseAddToCart";
+import useAddToCart from "../hooks/useAddToCart";
+import AddReview from '../components/AddReview/AddReview';
 
 
 
@@ -64,6 +65,7 @@ toast.error("Failed to add product to cart");
         </Card>
       </Box>
       <Divider sx={{my:3,borderBottomWidth:3}} />
+     <AddReview productId={id}/>
       {(data.reviews ?? []).map((review,index) => <ReviewItem key={review.id ?? index} review={review}/>)}
     </Container>
   )

@@ -3,9 +3,11 @@ import { Link, useNavigate } from 'react-router';
 import AddShoppingCartOutlinedIcon from '@mui/icons-material/AddShoppingCartOutlined';
 import { toast } from 'react-toastify';
 import { useAuthStore } from '../../store/useAuthSotre';
-import useAddToCart from '../../hooks/UseAddToCart';
+import useAddToCart from '../../hooks/useAddToCart';
+import { useTranslation } from 'react-i18next';
 
 export default function ProductsCard({products}) {
+  const{t}=useTranslation();
   const token = useAuthStore(state => state.token);
   const navigate = useNavigate();
   const {mutate, isPending} = useAddToCart();
@@ -25,6 +27,6 @@ export default function ProductsCard({products}) {
         </Box>
       </CardContent>
     </CardActionArea>
-    <Box sx={{p:2,pt:0,mt:'auto'}}><Button fullWidth variant="contained" startIcon={<AddShoppingCartOutlinedIcon/>} onClick={add} disabled={isPending || products.quantity === 0}>Add To Cart</Button></Box>
+    <Box sx={{p:2,pt:0,mt:'auto'}}><Button sx={{display:'flex',gap:0.5}} fullWidth variant="contained" startIcon={<AddShoppingCartOutlinedIcon/>} onClick={add} disabled={isPending || products.quantity === 0}>{t('home.add to cart')}</Button></Box>
   </Card>;
 }

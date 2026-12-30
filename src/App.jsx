@@ -27,8 +27,9 @@ import i18n from './i18n';
  const queryClient = new QueryClient();
 export default function App() {
  const mode=useThemeStore((state)=>state.mode);
- const theme=getTheme(mode);
  const language=useLanguageStore((state)=>state.language);
+ const dir=language=='en'?'ltr':'rtl';
+ const theme=getTheme(mode,dir);
  useEffect(()=>{
 
    i18n.changeLanguage(language);

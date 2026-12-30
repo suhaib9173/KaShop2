@@ -5,14 +5,14 @@ import { useAuthStore } from '../../store/useAuthSotre';
 import { Link } from 'react-router';
 import CartSummary from '../../components/Cart/CartSummary/CartSummary';
 import CartItem from '../../components/Cart/CartItem/CartItem';
-import useCart from "../../hooks/UseCart";
+import useCart from "../../hooks/useCart";
 import DeleteForeverIcon from '@mui/icons-material/DeleteForever';
-import UseClearCart from '../../hooks/UseClearCart';
+import UseClearCart from '../../hooks/useClearCart';
 import Swal from 'sweetalert2';
 
 export default function CartItems() {
  const token=useAuthStore((state)=>state.token);
-    const{data,isPending,isError}=useCart();;
+    const{data,isPending,isError}=useCart();
     const{mutate:clearCart,isPending:clearCartPending}=UseClearCart();
     console.log(data);
 const handleClearCart = async () => {
@@ -107,14 +107,8 @@ if(!token){
 <CartSummary total={data.cartTotal}/>
 
 </Box>
-
-
-
-
-
-    
+<Button variant='contained' fullWidth component={Link} to={`/checkout`}>Proceed to CheckOut.</Button>
 </Box>
-  
   
   </>
   )
